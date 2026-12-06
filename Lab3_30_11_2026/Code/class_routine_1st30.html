@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Class Routine | Md. Tahsin Ahmed Mugdha</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 16px;
+      font-family: Arial, Helvetica, sans-serif;
+      color: black;
+      background: white;
+    }
+
+    .page {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    h1, h2, p { text-align: center; }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      letter-spacing: normal;
+    }
+
+    .student-info {
+      margin: 22px 0 16px;
+      font-size: 16px;
+      line-height: 1.8;
+      text-align: left;
+    }
+
+    .student-info span {
+      display: inline-block;
+      min-width: 220px;
+      margin-right: 22px;
+    }
+
+    .table-wrap { overflow-x: auto; }
+
+    table {
+      width: 100%;
+      min-width: 1120px;
+      border-collapse: collapse;
+      table-layout: fixed;
+      border: 1px solid black;
+    }
+
+    caption {
+      caption-side: top;
+      padding: 12px 8px;
+      font-size: 21px;
+      font-weight: bold;
+    }
+
+    th, td {
+      border: 1px solid black;
+      padding: 8px 5px;
+      text-align: center;
+      vertical-align: middle;
+      overflow-wrap: anywhere;
+    }
+
+    thead th {
+      background: white;
+      font-weight: bold;
+    }
+
+    thead th small {
+      display: block;
+      margin-top: 5px;
+      font-size: 12px;
+      font-weight: normal;
+    }
+
+    tbody th[scope="row"] {
+      background: white;
+      font-weight: bold;
+      width: 95px;
+    }
+
+    td { height: 90px; }
+
+    .class-title {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    .details {
+      display: block;
+      margin-top: 4px;
+      font-size: 12px;
+      line-height: 1.35;
+    }
+
+    .lab { font-weight: bold; }
+
+    .break {
+      background: white;
+      font-weight: bold;
+      writing-mode: horizontal-tb;
+      transform: none;
+      letter-spacing: normal;
+      min-width: 42px;
+    }
+
+    tfoot td {
+      height: auto;
+      padding: 12px;
+      text-align: left;
+      font-weight: bold;
+      background: white;
+    }
+
+    .legend {
+      margin-top: 14px;
+      text-align: left;
+      font-size: 14px;
+    }
+
+    @media print {
+      body { padding: 8px; }
+      .page { max-width: none; }
+      table { min-width: 0; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <h1>Rajshahi University of Engineering &amp; Technology</h1>
+    <h2>Department of Electronics &amp; Telecommunication Engineering</h2>
+
+    <div class="student-info">
+      <span><strong>Name:</strong> Md. Tahsin Ahmed Mugdha</span>
+      <span><strong>Roll:</strong> 2304004</span>
+      <span><strong>Department:</strong> ETE</span>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <caption>Class Routine – 3-1 (1st 30) | Saturday–Wednesday</caption>
+        <thead>
+          <tr>
+            <th scope="col">DAY</th>
+            <th scope="col">1st<small>8:00 – 8:50 AM</small></th>
+            <th scope="col">2nd<small>8:50 – 9:40 AM</small></th>
+            <th scope="col">3rd<small>9:40 – 10:20 AM</small></th>
+            <th scope="col">BREAK<small>10:20 – 10:50 AM</small></th>
+            <th scope="col">4th<small>10:50 – 11:40 AM</small></th>
+            <th scope="col">5th<small>11:40 AM – 12:30 PM</small></th>
+            <th scope="col">6th<small>12:30 – 1:20 PM</small></th>
+            <th scope="col">BREAK<small>1:20 – 2:30 PM</small></th>
+            <th scope="col">7th<small>2:30 – 3:20 PM</small></th>
+            <th scope="col">8th<small>3:20 – 4:10 PM</small></th>
+            <th scope="col">9th<small>4:10 – 5:00 PM</small></th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <!-- Original routine day: Saturday. -->
+          <tr>
+            <th scope="row">SATURDAY</th>
+            <td colspan="3" class="lab">
+              <span class="class-title">Communication Lab</span>
+              ETE 3112
+              <span class="details">Sharaf Tasnim</span>
+            </td>
+            <td class="break" rowspan="5">BREAK<br>10:20–10:50 AM</td>
+            <td>
+              <span class="class-title">ETE 3115</span>
+              Numerical Methods in Engineering
+              <span class="details">R301<br>Hasan Sarker</span>
+            </td>
+            <td>
+              <span class="class-title">ETE 3117</span>
+              Control System
+              <span class="details">R301<br>Farzana Akter</span>
+            </td>
+            <td>
+              <span class="class-title">ETE 3113</span>
+              Microwave Engineering
+              <span class="details">R301<br>Dr. Md. Yeakub Ali / Sharaf Tasnim</span>
+            </td>
+            <td class="break" rowspan="5">BREAK<br>1:20–2:30 PM</td>
+            <td colspan="3" class="lab">
+              <span class="class-title">Antenna Lab</span>
+              ETE 3114
+              <span class="details">Dr. Md. Yeakub Ali</span>
+            </td>
+          </tr>
+
+          <!-- Original routine day: Sunday. -->
+          <tr>
+            <th scope="row">SUNDAY</th>
+            <td>
+              <span class="class-title">ETE 3113</span>
+              Microwave Engineering
+              <span class="details">R302<br>Dr. Md. Yeakub Ali / Sharaf Tasnim</span>
+            </td>
+            <td>
+              <span class="class-title">EEE 3153</span>
+              Power System
+              <span class="details">R302<br>Md. Mahmudul Hasan</span>
+            </td>
+            <td>
+              <span class="class-title">ETE 3111</span>
+              Digital Communication
+              <span class="details">R302<br>Sharaf Tasnim</span>
+            </td>
+            <td colspan="3" class="lab">
+              <span class="class-title">Computer Lab / DSP Lab</span>
+              ETE 3116 / ETE 3118
+              <span class="details">Hasan Sarker / Farzana Akter</span>
+            </td>
+            <td></td><td></td><td></td>
+          </tr>
+
+          <!-- Original routine day: Monday. -->
+          <tr>
+            <th scope="row">MONDAY</th>
+            <td></td><td></td><td></td>
+            <td>
+              <span class="class-title">ETE 3111</span>
+              Digital Communication
+              <span class="details">R302<br>Sharaf Tasnim</span>
+            </td>
+            <td>
+              <span class="class-title">ETE 3115</span>
+              Numerical Methods in Engineering
+              <span class="details">R302<br>Hasan Sarker</span>
+            </td>
+            <td>
+              <span class="class-title">EEE 3153</span>
+              Power System
+              <span class="details">R302<br>Md. Mahmudul Hasan</span>
+            </td>
+            <td colspan="3" class="lab">
+              <span class="class-title">Computer Lab</span>
+              CSE 3154 – Web Programming
+              <span class="details">Md. Rakibul Islam</span>
+            </td>
+          </tr>
+
+          <!-- Original routine day: Tuesday. -->
+          <tr>
+            <th scope="row">TUESDAY</th>
+            <td></td><td></td><td></td>
+            <td>
+              <span class="class-title">ETE 3115</span>
+              Numerical Methods in Engineering
+              <span class="details">R304<br>Hasan Sarker</span>
+            </td>
+            <td>
+              <span class="class-title">ETE 3111</span>
+              Digital Communication
+              <span class="details">R304<br>Sharaf Tasnim</span>
+            </td>
+            <td>
+              <span class="class-title">ETE 3117</span>
+              Control System
+              <span class="details">R304<br>Farzana Akter</span>
+            </td>
+            <td></td><td></td><td></td>
+          </tr>
+
+          <!-- Original routine day: Wednesday. -->
+          <tr>
+            <th scope="row">WEDNESDAY</th>
+            <td colspan="3" class="lab">
+              <span class="class-title">DSP Lab</span>
+              EEE 3154
+              <span class="details">Md. Mahmudul Hasan</span>
+            </td>
+            <td>
+              <span class="class-title">ETE 3117</span>
+              Control System
+              <span class="details">R303<br>Farzana Akter</span>
+            </td>
+            <td>
+              <span class="class-title">EEE 3153</span>
+              Power System
+              <span class="details">R303<br>Md. Mahmudul Hasan</span>
+            </td>
+            <td>
+              <span class="class-title">ETE 3113</span>
+              Microwave Engineering
+              <span class="details">R303<br>Dr. Md. Yeakub Ali / Sharaf Tasnim</span>
+            </td>
+            <td></td><td></td><td></td>
+          </tr>
+        </tbody>
+
+        <tfoot>
+          <tr>
+            <td colspan="12">
+              Room information: Please follow the room numbers mentioned in each class cell.
+              <div class="legend">Theory Class: regular course periods &nbsp; | &nbsp; Lab Class: practical sessions</div>
+            </td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hostel Admission Form</title>
+</head>
+
+<body>
+
+<form action="application-confirm.html" method="get">
+
+    <table width="100%">
+        <tr>
+            <td align="center">
+                <h2>RAJSHAHI UNIVERSITY OF ENGINEERING &amp; TECHNOLOGY</h2>
+                <h3>HOSTEL ADMISSION FORM</h3>
+            </td>
+
+            <td align="center">
+                <table border="1" width="130" height="170">
+                    <tr>
+                        <td align="center">
+                            Passport Size<br>Photo
+                        </td>
+                    </tr>
+                </table>
+
+                <input type="file" name="photo"
+                accept=".jpg,.jpeg,.png" required>
+            </td>
+        </tr>
+    </table>
+
+    <p>
+        To,<br>
+        The Hostel Provost
+    </p>
+
+    <p>Sir,</p>
+
+    <p>
+        I wish to apply for admission to the hostel.
+        I am giving below the necessary information.
+    </p>
+
+   
+
+    <fieldset>
+
+        <legend>A. Applicant Details</legend>
+
+        <p>
+            Full Name:
+            <input type="text" name="full_name"
+            size="50" required>
+        </p>
+
+        <p>
+            Roll:
+            <input type="text" name="roll"
+            pattern="[0-9]{7}" required>
+        </p>
+
+        <p>
+            Department:
+
+            <select name="department" required>
+                <option value="">Select Department</option>
+                <option>ETE</option>
+                <option>EEE</option>
+                <option>CSE</option>
+                <option>CE</option>
+                <option>ME</option>
+                <option>IPE</option>
+                <option>GCE</option>
+                <option>URP</option>
+                <option>ARCH</option>
+            </select>
+        </p>
+
+        <p>
+            Date of Birth:
+            <input type="date" name="date_of_birth"
+            min="1980-01-01" max="2010-11-30" required>
+        </p>
+
+        <p>
+            Mobile Number:
+            <input type="tel" name="mobile"
+            pattern="01[3-9][0-9]{8}" required>
+        </p>
+
+    </fieldset>
+
+    <fieldset>
+
+        <legend>B. Permanent Address</legend>
+
+        <p>
+            Division:
+
+            <select name="division" required>
+                <option value="">Select Division</option>
+                <option>Dhaka</option>
+                <option>Chattogram</option>
+                <option>Rajshahi</option>
+                <option>Khulna</option>
+                <option>Barishal</option>
+                <option>Sylhet</option>
+                <option>Rangpur</option>
+                <option>Mymensingh</option>
+            </select>
+        </p>
+
+        <p>Full Address:</p>
+
+        <textarea name="address" rows="6"
+        cols="75" maxlength="250" required></textarea>
+
+        <p>
+            Distance from RUET (km):
+            <input type="number" name="distance"
+            min="0" max="1000" required>
+        </p>
+
+    </fieldset>
+
+    <fieldset>
+
+        <legend>C. Academic Results</legend>
+
+        <table border="1" cellpadding="8" width="100%">
+
+            <caption>Academic Information</caption>
+
+            <tr>
+                <th>Examination</th>
+                <th>Board / Institution</th>
+                <th>Passing Year</th>
+                <th>GPA / CGPA</th>
+            </tr>
+
+            <tr>
+                <td>SSC</td>
+
+                <td>
+                    <input type="text" name="ssc_board"
+                    aria-label="SSC Board" required>
+                </td>
+
+                <td>
+                    <input type="number" name="ssc_year"
+                    aria-label="SSC Passing Year" required>
+                </td>
+
+                <td>
+                    <input type="number" name="ssc_gpa"
+                    min="0" max="5" step="0.01"
+                    aria-label="SSC GPA" required>
+                </td>
+            </tr>
+
+            <tr>
+                <td>HSC</td>
+
+                <td>
+                    <input type="text" name="hsc_board"
+                    aria-label="HSC Board" required>
+                </td>
+
+                <td>
+                    <input type="number" name="hsc_year"
+                    aria-label="HSC Passing Year" required>
+                </td>
+
+                <td>
+                    <input type="number" name="hsc_gpa"
+                    min="0" max="5" step="0.01"
+                    aria-label="HSC GPA" required>
+                </td>
+            </tr>
+
+            <tr>
+                <td>B.Sc. (So far)</td>
+
+                <td>
+                    <input type="text" name="bsc_institution"
+                    aria-label="BSc Institution" required>
+                </td>
+
+                <td>
+                    <input type="number" name="bsc_year"
+                    aria-label="BSc Passing Year" required>
+                </td>
+
+                <td>
+                    <input type="number" name="bsc_cgpa"
+                    min="0" max="4" step="0.01"
+                    aria-label="BSc CGPA" required>
+                </td>
+            </tr>
+
+        </table>
+
+    </fieldset>
+
+    <fieldset>
+
+        <legend>D. Hall Preference</legend>
+
+        <p>Preferred Hall:</p>
+
+        <input type="radio" name="hall"
+        value="Hall 1" required> Hall 1<br>
+
+        <input type="radio" name="hall"
+        value="Hall 2"> Hall 2<br>
+
+        <input type="radio" name="hall"
+        value="Hall 3"> Hall 3<br>
+
+        <input type="radio" name="hall"
+        value="Hall 4"> Hall 4<br>
+
+        <p>Facilities Needed:</p>
+
+        <input type="checkbox" name="facilities"
+        value="Internet"> Internet<br>
+
+        <input type="checkbox" name="facilities"
+        value="Reading Room"> Reading Room<br>
+
+        <input type="checkbox" name="facilities"
+        value="Dining Facility"> Dining Facility<br>
+
+        <p>
+            Preferred Move-in Date:
+            <input type="date" name="move_in_date" required>
+        </p>
+
+        <p>Reason for Applying:</p>
+
+        <textarea name="reason" rows="6"
+        cols="75" minlength="20" required></textarea>
+
+    </fieldset>
+
+    <input type="hidden" name="form_version" value="1.0">
+
+    <p>
+        <input type="checkbox" name="declaration"
+        value="accepted" required>
+
+        I declare that all information given above is true and correct.
+    </p>
+
+    <p>
+        <input type="submit" value="Submit Application">
+        <input type="reset" value="Clear Form">
+    </p>
+
+</form>
+
+</body>
+</html>
